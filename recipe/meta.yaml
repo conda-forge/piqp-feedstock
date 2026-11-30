@@ -1,5 +1,5 @@
 {% set name = "piqp" %}
-{% set version = "0.8.0" %}
+{% set version = "0.8.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/PREDICT-EPFL/{{ name }}/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: e032731ddd63a943dd12b940349ea30e7ef9ca0e8a3f66c8a498277887b3f151
+  sha256: 5d18e66afce9faf320cea870d4644802b9318e5b60ad5d4ce91f9283b1890cd3
 
 build:
   skip: true  # [win and vc<14]
